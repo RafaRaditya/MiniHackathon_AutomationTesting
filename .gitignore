@@ -1,6 +1,0 @@
-.venv/
-.browser_profile/
-__pycache__/
-*.pyc
-ocr_result.csv
-README.md
